@@ -1,0 +1,29 @@
+# secrets
+.env
+*.env
+
+# corpus data (AphasiaBank terms: do not redistribute)
+*.cha
+ctrl_files/
+pwa_files/
+dataset/
+annotation_tasks.json
+groundtruth.json
+llm_groundtruth.json
+train.json
+val.json
+test.json
+filtered_ids.json
+*.tsv
+predictions_*.json
+
+# model weights / large files
+output/**/best/
+*.safetensors
+*.bin
+*.pt
+
+# misc
+__pycache__/
+.DS_Store
+venv/

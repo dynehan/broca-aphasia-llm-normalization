@@ -1,0 +1,122 @@
+[
+  {
+    "system": "S1",
+    "metrics": {
+      "chrf": 51.13,
+      "rouge_l": 69.06,
+      "bertscore": 94.43,
+      "n": 264
+    },
+    "path": "output/S1/predictions_S1.json",
+    "by_severity": {
+      "MODERATE": {
+        "chrf": 48.39,
+        "rouge_l": 68.8,
+        "bertscore": 94.06,
+        "n": 133
+      },
+      "MILD": {
+        "chrf": 53.53,
+        "rouge_l": 69.55,
+        "bertscore": 94.83,
+        "n": 125
+      },
+      "SEVERE": {
+        "chrf": 55.72,
+        "rouge_l": 64.35,
+        "bertscore": 94.15,
+        "n": 6
+      }
+    }
+  },
+  {
+    "system": "S2",
+    "metrics": {
+      "chrf": 51.84,
+      "rouge_l": 69.39,
+      "bertscore": 94.35,
+      "n": 264
+    },
+    "path": "output/S2/predictions_S2.json",
+    "by_severity": {
+      "MODERATE": {
+        "chrf": 49.31,
+        "rouge_l": 68.69,
+        "bertscore": 93.9,
+        "n": 133
+      },
+      "MILD": {
+        "chrf": 54.14,
+        "rouge_l": 70.85,
+        "bertscore": 94.92,
+        "n": 125
+      },
+      "SEVERE": {
+        "chrf": 50.63,
+        "rouge_l": 54.43,
+        "bertscore": 92.8,
+        "n": 6
+      }
+    }
+  },
+  {
+    "system": "S3",
+    "metrics": {
+      "chrf": 39.95,
+      "rouge_l": 59.54,
+      "bertscore": 92.43,
+      "n": 264
+    },
+    "path": "output/S3/predictions_S3.json",
+    "by_severity": {
+      "MODERATE": {
+        "chrf": 36.22,
+        "rouge_l": 59.14,
+        "bertscore": 92.16,
+        "n": 133
+      },
+      "MILD": {
+        "chrf": 43.59,
+        "rouge_l": 60.76,
+        "bertscore": 92.77,
+        "n": 125
+      },
+      "SEVERE": {
+        "chrf": 23.66,
+        "rouge_l": 42.86,
+        "bertscore": 91.03,
+        "n": 6
+      }
+    }
+  },
+  {
+    "system": "S4",
+    "metrics": {
+      "chrf": 40.2,
+      "rouge_l": 60.93,
+      "bertscore": 93.02,
+      "n": 264
+    },
+    "path": "output/S4/predictions_S4.json",
+    "by_severity": {
+      "MODERATE": {
+        "chrf": 36.4,
+        "rouge_l": 60.25,
+        "bertscore": 92.68,
+        "n": 133
+      },
+      "MILD": {
+        "chrf": 43.85,
+        "rouge_l": 62.22,
+        "bertscore": 93.49,
+        "n": 125
+      },
+      "SEVERE": {
+        "chrf": 25.84,
+        "rouge_l": 49.21,
+        "bertscore": 90.79,
+        "n": 6
+      }
+    }
+  }
+]
